@@ -1,0 +1,25 @@
+PRD for Peak Tracker
+
+Purpose:  The Peak Tracker will help me to easily track which mountains the user has hiked and when they hiked it along with other details.  
+
+Scope:  I am hoping this app will help people to be able to track their hikes more easily by just scrolling around on a map.  If this was a great app, perhaps I could sell it online.  I think it would be great app for a mobile device. A
+
+I am looking to create an app that will start from a topographical map of NH.  When looking at the map, each of the prominent peaks will be labeled with their name and a marker which can be selected by the user. 
+
+Once the marker is selected, a form will open that will allow me to select a calendar - that indicates date hiked. There will also be a open field in the form to write notes about conditions, interesting sights and friends that hiked with the user.  The form should also have the ability to store photos.  
+
+It would be beneficial to have export features: sync with Google Sheets, CSV export, share with friends.
+
+Non-functional requirements will include:  mobile first - ioS /Android, offline capability, simple and lightweight UI. 
+
+Success metrics:  Positive ratings in app stores.  Retention rate - do users keep using after first month? Increase in use over time.  
+
+Future features:  Gamification - badges for 48, winter 48, seasons grid, 52 with a view, 100 highest, etc.  Photoupload with geotagging, Social sharing, Integration with Garmin, apple watch, Suunto
+
+This information will feed into a spreadsheet that will have all information captured in separate rows per mountain data added.  
+
+Info will be in columns: Column A: Mountain, Column B: Date Hiked, Column C: Notes about conditions, interesting sights and friends that hiked with the user. 
+
+This app will be for any of these population of hikers:  hikers in New Hampshire (4000-footer climbers, AMC Grid finishers, casual hikers).
+
+Map features: interactive topo map, zoom/pan, selectable markers for peaks. Perhaps a search feature… 
